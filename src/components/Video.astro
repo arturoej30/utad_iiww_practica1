@@ -1,0 +1,45 @@
+---
+const { image, titulo, usuario, vistas } = Astro.props;
+---
+
+<article class="video-card">
+                <img class="video-image" src={image} alt={titulo} />
+                <h3>{titulo}</h3>
+                <p>{usuario} · {vistas} visualizaciones</p>
+            </article>
+
+<style>
+    .video-card {
+        background-color: #FFFFFF;
+        border: 1px solid #DDDDDD;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .video-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .video-image {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .video-card h3 {
+        font-size: 16px;
+        margin: 10px;
+        color: #D92735;
+    }
+
+    .video-card p {
+        font-size: 14px;
+        margin: 0 10px 10px;
+        color: #666666;
+    }
+    </style>
+
+
+    

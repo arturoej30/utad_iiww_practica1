@@ -1,0 +1,75 @@
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<header class="cabecera">
+
+  <!-- LOGO -->
+  <div class="logo">
+    <a href="/">▶ VidArt</a>
+  </div>
+
+  <!-- BUSCADOR -->
+  <div class="buscador">
+    <form action="/feed" method="GET">
+      <input
+        type="search"
+        name="q"
+        placeholder="Buscar vídeos..."
+        aria-label="Buscar vídeos"
+      />
+      <button type="submit" aria-label="Buscar">
+        🔍
+      </button>
+    </form>
+  </div>
+
+  <!-- REGISTRO -->
+  <div class="registro">
+    <a href="/signin">
+      <span aria-hidden="true">👤</span>
+      Log in
+    </a>
+  </div>
+
+</header>
+
+<style>
+   .cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(212, 100, 30);
+
+
+    min-height: 150px;
+    padding: 20px 80px;
+    box-sizing: border-box;
+  }
+
+  .logo a {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    color: #3d0774;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+  .buscador {
+    width: 40%;
+  }
+
+  .buscador form {
+    display: flex;
+  }
+
+  .buscador input {
+    flex: 1;
+    padding: 10px;
+  }
+
+  .registro a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 40px;
+  }
+</style>

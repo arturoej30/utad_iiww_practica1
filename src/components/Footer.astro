@@ -1,0 +1,96 @@
+
+<footer class="footer">
+
+  <div class="footer-content">
+
+    <div class="footer-section">
+      <h3>Mi página</h3>
+      <p>Conecta, comparte y descubre.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Información</h3>
+      <a href="/sobre-nosotros">Sobre nosotros</a>
+      <a href="/contacto">Contacto</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Legal</h3>
+      <a href="/terminos">Términos y condiciones</a>
+      <a href="/privacidad">Política de privacidad</a>
+      <a href="/cookies">Política de cookies</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Comunidad</h3>
+      <a href="/normas">Normas de comunidad</a>
+      <a href="/ayuda">Ayuda</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Mi página. Todos los derechos reservados.</p>
+  </div>
+
+</footer>
+
+<style>
+  .footer {
+    background-color: #FFFFFF;
+    color: #222222;
+    padding: 40px 30px 20px;
+    border-top: 3px solid #D92735;
+  }
+
+  .footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-section h3 {
+    color: #D92735;
+    margin: 0 0 10px;
+  }
+
+  .footer-section p,
+  .footer-section a {
+    color: #666666;
+    font-size: 14px;
+    text-decoration: none;
+  }
+
+  .footer-section a:hover {
+    color: #D92735;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid #DDDDDD;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    color: #888888;
+    font-size: 13px;
+  }
+
+  @media (max-width: 768px) {
+    .footer-content {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .footer-content {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
