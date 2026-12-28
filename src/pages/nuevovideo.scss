@@ -1,0 +1,153 @@
+.contenedor-superior {
+    display: flex; // Para usar flexbox, debes declarar que deseas usar un contexto de formato flexible
+    flex-wrap: wrap; //Se agrupan cuando la pantalla mas pequeña
+    gap: 20px; //Esto crea 20 píxeles de separación entre las tres columnas.
+    align-items: center; //alinea cada bloque en el eje vertical
+    
+}
+.subir-video {
+    flex: 1;
+    //border: 1px dashed #999;
+    margin: 20px;
+    min-height: 100px;
+    padding: 10px;
+}
+
+.info-video {
+    display: flex;
+    flex: 1;
+    flex-direction:column;
+    background-color: rgb(255, 255, 255);
+    gap: 15px;
+    padding: 15px;
+}
+
+.subir-miniatura {
+    flex: 1;
+    //border: 1px dashed #999;
+     
+    margin: 20px;
+    min-height: 100px;
+    padding: 10px;
+
+}
+.info-video label {
+    display: flex;
+   flex-direction: column;
+    gap: 8px;
+     width: 100%;
+}
+.info-video input {
+    height: 15px;
+}
+.info-video textarea {
+    min-height: 120px;
+    resize: vertical; //permite al usuario modificar la altura, pero no la anchura.
+}
+.info-video input,
+.info-video textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+// Altura de los marcos de subida
+$altura-marco-subida: 150px;
+
+// Borde de los marcos de subida
+$bordes-marcos-subida: 2px dashed #e4901b;
+$color-fondo-subida: #eeecc4;
+$tipo-letra-subida: Arial, sans-serif;
+$color-texto-subida: #d25e5e;
+
+.subir-video,
+.subir-miniatura {
+    min-height: $altura-marco-subida;
+    border: $bordes-marcos-subida;
+    background-color: $color-fondo-subida;
+    font-family: $tipo-letra-subida;
+    color: $color-texto-subida;
+
+}
+.botones-video {
+
+    display: flex; 
+   
+    gap:50px;
+    padding-left: 50px;
+    margin-right: 40px;
+    margin-left: 1050px;
+    width: 300px;
+    background: rgb(255, 255, 255);
+   
+}
+@mixin estilo-boton {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+   
+}
+.boton1 {
+    @include estilo-boton;
+    background-color: #6fd25b;
+    color: white;
+     &:hover {
+        background-color: #043f20;
+    }
+}
+.boton2 {
+    @include estilo-boton;
+    background-color: #ddd;
+    color: #333;
+    &:hover {
+        background-color: #eb6d6d;
+    }
+}
+@mixin boton-selector-de-archivo {
+    background-color: #e4901b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.subir-video input[type="file"]::file-selector-button {
+    @include boton-selector-de-archivo;
+}
+
+.subir-miniatura input[type="file"]::file-selector-button {
+    @include boton-selector-de-archivo;
+}
+.categoria-video {
+    margin: 20px 40px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.categoria-video select {
+    padding: 10px 40px;
+    border: 1px solid #e4901b;
+    border-radius: 6px;
+    background-color: rgb(255, 255, 255);
+    color: #07391e;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 70px;
+}
+.categoria-video label {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+
+
+
+    
+
